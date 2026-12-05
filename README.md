@@ -1,7 +1,5 @@
 # Flagman S
 
-![Flagman S](assets/logo.png)
-
 ## English
 
 Flagman S connects your AI assistant to the law of Kazakhstan: legislation in

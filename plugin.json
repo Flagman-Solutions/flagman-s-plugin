@@ -30,8 +30,6 @@
         "websiteURL": "https://api.bestprofi.com/mcp",
         "privacyPolicyURL": "https://bestprofi.com/legal/privacy",
         "termsOfServiceURL": "https://bestprofi.com/legal/terms",
-        "logo": "./assets/logo.png",
-        "composerIcon": "./assets/composer-icon.png",
         "supportURL": "https://api.bestprofi.com/support"
       },
       "review": {

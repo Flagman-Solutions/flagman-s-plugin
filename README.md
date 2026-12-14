@@ -13,6 +13,12 @@ force. Find a court case by its exact number and read how each instance decided
 it. Names of individuals in judicial texts are masked; there is no case search
 by surname.
 
+### Not legal advice
+
+Flagman S provides legal information from official sources. It is not
+professional legal advice and does not replace a lawyer. Before acting on your
+own situation, consult a qualified lawyer in Kazakhstan.
+
 ### What is inside
 
 One Kazakhstan legal research skill and the Flagman S remote MCP server. The
@@ -65,6 +71,11 @@ Flagman S подключает Claude к праву Казахстана: дей
 документ, статью или пункт по реквизитам и проверьте, действует ли он. Найдите
 дело по точному номеру и прочитайте, как его решала каждая инстанция. Имена
 граждан в текстах актов скрыты; поиска дел по фамилии нет.
+
+**Не юридическая консультация.** Flagman S даёт правовую информацию из
+официальных источников. Это не профессиональная юридическая консультация и не
+замена юристу: прежде чем действовать в своей ситуации, обратитесь к
+квалифицированному юристу Казахстана.
 
 В пакете — навык работы с правом Казахстана и удалённый MCP-сервер Flagman S.
 Кода сервера в пакете нет, на вашем компьютере он ничего не запускает. Все пять

@@ -9,6 +9,15 @@ Use the `flagman-s` remote MCP server. Its five subscriber tools are read-only.
 Follow the schemas exposed by the connected server; do not invent argument keys
 or unsupported options. Host-qualified tool names may include the server prefix.
 
+## Legal information, not legal advice
+
+Answers built from Flagman S are legal information, not professional legal
+advice, and they do not replace a lawyer. When the user asks what the law means
+for their own situation, explain the relevant provisions and court practice in
+general terms, say plainly that this is not professional legal advice, and
+suggest checking the decision with a qualified lawyer in Kazakhstan before
+acting. Do not promise how the user's own case will end.
+
 ## Route the request
 
 | User's task | Tool and approach |
